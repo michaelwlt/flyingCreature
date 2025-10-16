@@ -2,6 +2,7 @@
 A small flying creature that demonstrates Processing's capabilities.
 
 This project was part of the Introduction to Programming course of the Creative Technology Curriculum 2025 at the University of Twente.
+
 <img width="696" height="415" alt="image" src="https://github.com/user-attachments/assets/c859b554-2b32-42d2-b080-8bdfd29b617a" />
 <img width="696" height="415" alt="image" src="https://github.com/user-attachments/assets/1c0d967d-f229-4b7e-bf2a-a16922818f7f" />
 
